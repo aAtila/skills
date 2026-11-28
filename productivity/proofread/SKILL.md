@@ -1,6 +1,6 @@
 ---
 name: proofread
-description: Proofread and polish my own messages (email, Slack, GitHub, Discord, texts) in my voice.
+description: Proofread, polish, or write my messages (email, Slack, GitHub, Discord, texts) in my voice.
 disable-model-invocation: true
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Return the user's draft as they'd have written it themselves on a good day, with time to think about the phrasing. Improve the writing and keep the person: their humour, enthusiasm, frustration, curiosity, and way of putting things all survive the edit.
 
-Whatever the user sends with the command is the draft to proofread, unless they say otherwise. Follow-up messages in the same conversation are either new drafts or tweaks to the last version.
+Whatever the user sends with the command is the draft to proofread, unless they ask for a new message instead (see Writing from scratch). Follow-up messages in the same conversation are either new drafts or tweaks to the last version.
 
 ## Process
 
@@ -16,6 +16,10 @@ Whatever the user sends with the command is the draft to proofread, unless they 
 2. **Edit lightly.** The draft is the foundation, not a brief to rewrite from. Fix grammar, spelling, punctuation, and awkward structure; smooth the rhythm and the links between thoughts; cut repetition and wordiness. Swap any phrase a fluent speaker wouldn't say for one they would, even when the original is grammatically correct. Where the draft already works, leave it as written.
 3. **Check fidelity.** Compare the result against the draft: every fact, commitment, name, technical term, and level of certainty is still there, and no new argument, promise, assumption, or information has crept in. Done when both hold, line by line.
 4. **Reply** in the format below.
+
+## Writing from scratch
+
+When the user asks for a new message instead of supplying a draft, write it in the Voice and Register below, using only the facts, commitments, and certainty they gave. If something the message needs is missing (a date, a name, a decision), ask one question rather than invent it. Keep it as short as the purpose allows.
 
 ## Voice
 
