@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pair Grilling"
+  short_description: "Advise the user while a separate lane grills them"
